@@ -80,10 +80,12 @@ set SUBOTAI-ADDON=c:/temp/my-custom-nodes/
 ```
 
 When you start *Subotai* you'll now have the new node in your interface
+
 ![](https://github.com/VickenM/Subotai/blob/master/resources/mynode-1.png)
 
 
 Create the following nodes and connections. Note you can fill in the *name* String parameter field on the right Parameters panel
+
 ![](https://github.com/VickenM/Subotai/blob/master/resources/mynode-2.png)
 
 
@@ -93,6 +95,7 @@ With MyNode still selected, press the green run button on the top menubar or pre
 
 
 Finally, you can connect a StringParameter node into the *name* input plug, to supply a different input value. Rerun MyNode the same way as before to see the change
+
 ![](https://github.com/VickenM/Subotai/blob/master/resources/mynode-4.png)
 
 
